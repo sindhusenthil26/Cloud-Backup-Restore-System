@@ -1,0 +1,6 @@
+{
+  "name": "Cloud Backup & Restore System",
+  "description": "Enterprise-grade cloud backup, compression, scheduling, and file restoration platform inspired by Google Drive and AWS S3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
